@@ -1,1 +1,1 @@
-print("Sorry you are not eligible")
+print("you are not eligible")
